@@ -13,3 +13,12 @@ footer{min-height:100px;padding:25px 7vw;display:flex;align-items:center;justify
 
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* Identidade e história da marca */
+.brand-story{background:radial-gradient(ellipse at 18% 50%,rgba(13,89,157,.12),transparent 38%),#050910}
+.brand-story-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:8vw;align-items:center;margin-top:58px}
+.brand-symbol-card{position:relative;min-height:390px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;border:1px solid rgba(105,177,232,.2);background:linear-gradient(145deg,rgba(12,27,44,.78),rgba(3,7,13,.96));box-shadow:inset 0 0 90px rgba(20,124,215,.07),0 25px 70px rgba(0,0,0,.25)}
+.brand-symbol-card:before,.brand-symbol-card:after{content:"";position:absolute;background:rgba(57,181,255,.45)}.brand-symbol-card:before{width:1px;height:72%;left:50%;top:14%}.brand-symbol-card:after{height:1px;width:72%;top:50%;left:14%}
+.brand-symbol-card img{position:relative;z-index:1;width:min(68%,260px);height:auto;object-fit:contain;filter:drop-shadow(0 0 28px rgba(32,151,255,.22))}.brand-symbol-card span{position:relative;z-index:1;color:#82a9cb;font-size:8px;letter-spacing:3px}
+.brand-story-copy h2{font:600 clamp(36px,4.5vw,58px)/1.08 var(--display);letter-spacing:-2.5px;margin:17px 0 28px}.brand-story-copy h2 span{color:var(--blue-bright)}.brand-story-copy>p:not(.overline):not(.brand-signature){color:#a5b3c3;font-size:13px;line-height:1.95;margin-bottom:17px}.brand-story-copy strong{color:#e5f2ff}.brand-signature{margin-top:27px;padding-top:19px;border-top:1px solid var(--line);color:var(--blue-bright);font-size:8px;letter-spacing:1.8px;line-height:1.8}
+@media(max-width:700px){.brand-story-layout{grid-template-columns:1fr;gap:38px;margin-top:40px}.brand-symbol-card{min-height:290px}.brand-symbol-card img{width:min(58%,210px)}.brand-story-copy h2{font-size:39px}}
