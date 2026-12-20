@@ -55,3 +55,9 @@ footer{min-height:100px;padding:25px 7vw;display:flex;align-items:center;justify
 .brand-banner-header{height:clamp(190px,22vw,290px);min-height:0;padding:0 24px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .brand-banner-header img{width:100%;height:100%;max-width:1600px;max-height:none;object-fit:contain;object-position:center}
 @media(max-width:700px){.brand-banner-header{height:clamp(120px,34vw,190px);padding:0 10px}.brand-banner-header img{width:100%;height:100%;object-fit:contain}}
+
+
+/* Banner horizontal preparado para o cabeçalho */
+.brand-banner-header{width:100%;height:auto;min-height:0;max-height:none;padding:0;display:block;overflow:hidden;background:#03060c}
+.brand-banner-header img{display:block;width:100%;height:auto;max-width:none;max-height:none;object-fit:contain;object-position:center}
+@media(max-width:700px){.brand-banner-header{height:auto;padding:0}.brand-banner-header img{width:100%;height:auto;max-height:none;object-fit:contain}}
