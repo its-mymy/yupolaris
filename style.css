@@ -43,3 +43,9 @@ footer{min-height:100px;padding:25px 7vw;display:flex;align-items:center;justify
 .scroll-cue{left:10vw}
 @media(max-width:1000px){.hero{padding-left:7vw;padding-right:7vw}.scroll-cue{left:7vw}.brand-banner-header{padding-left:4vw;padding-right:4vw}}
 @media(max-width:700px){.site-header .topbar{height:70px;padding:0 22px}.brand-banner-header{min-height:120px;max-height:250px;padding:8px 12px 18px}.brand-banner-header img{max-height:220px;width:100%}.hero{min-height:600px;padding:85px 25px 100px}.hero-kicker{margin-top:30px}.hero-meta{margin-top:38px}.scroll-cue{left:25px}}
+
+
+/* Banner em largura total: ocupa toda a faixa superior do cabeçalho */
+.brand-banner-header{width:100%;min-height:0;max-height:none;height:auto;padding:0;display:block;background:#03060c;overflow:hidden;border-top:1px solid rgba(126,180,229,.12)}
+.brand-banner-header img{display:block;width:100%;max-width:none;height:auto;max-height:none;object-fit:contain;object-position:center}
+@media(max-width:700px){.brand-banner-header{min-height:0;max-height:none;padding:0}.brand-banner-header img{width:100%;height:auto;max-height:none;object-fit:contain}}
